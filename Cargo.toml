@@ -1,0 +1,22 @@
+[package]
+name = "astro-skins"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Install and remove custom skin packs for CTR Nitro-Fueled (PC host)"
+
+[dependencies]
+eframe = { version = "0.38.1", default-features = false, features = ["glow", "default_fonts"] }
+flate2 = "1.1.11"
+image = { version = "0.25.10", default-features = false, features = ["png"] }
+lzma-rs = "0.3.0"
+rfd = "0.18.0"
+serde_json = "1.0.157"
+sha2 = "0.11.3"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"

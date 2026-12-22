@@ -1,0 +1,10 @@
+/target
+# builds, mod packs, backups and local settings: never committed
+/dist
+/packs
+/backups
+game.txt
+*.pak
+*.bin
+*.png
+*.astro-journal
